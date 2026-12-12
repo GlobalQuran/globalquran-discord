@@ -3,7 +3,7 @@
 **The Quran in Discord: any ayah in Arabic with 100+ translations, search, tafsir, recitations, and a verse every day.**
 Free, open source, no votes, no paywall. From [globalquran.com](https://globalquran.com).
 
-[**Add to your server**](https://discord.com/oauth2/authorize?client_id=APP_ID&scope=bot+applications.commands&permissions=52224) · [globalquran.com](https://globalquran.com)
+[**Add to your server**](https://discord.com/oauth2/authorize?client_id=1581108170540060734&scope=bot+applications.commands&permissions=52224) · [globalquran.com](https://globalquran.com)
 
 > The live bot also redirects `https://discord.globalquran.com/invite` to this link. It can also be added to your own
 > Discord account, so the commands work in any server and in DMs.
