@@ -121,7 +121,7 @@ func rtl(s string) string { return rli + s + pdi }
 // isolate keeps a name in its own direction inside a sentence, so an Arabic name does not pull the sentence's
 // punctuation to its side.
 func isolate(s string) string { return fsi + s + pdi }
-func ltr(s string) string { return lri + s + pdi }
+func ltr(s string) string     { return lri + s + pdi }
 
 var easternDigits = []rune("٠١٢٣٤٥٦٧٨٩")
 
