@@ -67,7 +67,7 @@ scheduler (one container at a time) ──▶ today's verse (cached) ──▶ D
 - **Commands** arrive on the Interactions Endpoint (Ed25519-verified). An answer that takes longer than about two
   seconds is deferred and edited in. The gateway (Guilds intent only) shows the bot online and tells it when it is
   removed from a server, so that server's settings are forgotten.
-- **Global Quran API** with the bot's own key (`gq_discordapp_…`). Lists are cached for a day and text for a week. For
+- **Global Quran API** with the bot's own key (`gq_gqdiscord_…`). Lists are cached for a day and text for a week. For
   search, the whole text of an edition is loaded once (about 1 MB) and kept for the eight editions searched most
   recently, so a search makes no API call once its edition is loaded.
 - **Daily verses** are planned 26 hours ahead from the settings, in each server's or member's time zone (the hour stays
@@ -89,7 +89,7 @@ has no message content intent. See [PRIVACY.md](PRIVACY.md) and [TERMS.md](TERMS
 | Variable | |
 |---|---|
 | `DISCORD_TOKEN`, `DISCORD_APP_ID`, `DISCORD_PUBLIC_KEY` | From the Discord developer portal |
-| `GLOBALQURAN_API_KEY` | The bot's Global Quran key (`gq_discordapp_…`, migration `000051_globalquran_discord_key`) |
+| `GLOBALQURAN_API_KEY` | The bot's Global Quran key (`gq_gqdiscord_…`, migration `000051_globalquran_discord_key`) |
 | `GLOBALQURAN_API_URL` | Default `https://api.globalquran.com` |
 | `DATA_DIR`, `PORT` | Default `/data`, `8080` |
 | `SUPPORT_URL` | Optional: a support server invite, shown in `/help` |

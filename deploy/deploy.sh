@@ -12,7 +12,7 @@
 # Environment (from GitHub Actions secrets, or by hand from /root/.config/globalquran-discord.env:
 #   set -a; . /root/.config/globalquran-discord.env; set +a; bash deploy.sh globalquran-discord:<sha>):
 #   DISCORD_TOKEN, DISCORD_APP_ID, DISCORD_PUBLIC_KEY   from the Discord developer portal
-#   GLOBALQURAN_DISCORD_API_KEY   the bot's Global Quran key (gq_discordapp_..., migration 000051), sent as X-API-Key
+#   GLOBALQURAN_DISCORD_API_KEY   the bot's Global Quran key (gq_gqdiscord_..., migration 000051), sent as X-API-Key
 #   SUPPORT_URL      optional: a support server invite, shown in /help
 #   TEST_GUILD_ID    optional: a server where commands are registered at once, for testing
 set -euo pipefail
@@ -35,7 +35,7 @@ for v in DISCORD_TOKEN DISCORD_APP_ID DISCORD_PUBLIC_KEY GLOBALQURAN_DISCORD_API
 done
 # The bot has its own key with its own prefix, so a wrong or inherited key (such as the MuslimSalat bot's
 # gq_discord_) can never be used by mistake.
-case "$GLOBALQURAN_DISCORD_API_KEY" in gq_discordapp_*) ;; *) echo "GLOBALQURAN_DISCORD_API_KEY does not look like the bot's key (gq_discordapp_...); refusing." >&2; exit 1 ;; esac
+case "$GLOBALQURAN_DISCORD_API_KEY" in gq_gqdiscord_*) ;; *) echo "GLOBALQURAN_DISCORD_API_KEY does not look like the bot's key (gq_gqdiscord_...); refusing." >&2; exit 1 ;; esac
 
 if [ -n "${REGISTRY_TOKEN:-}" ]; then
   echo "$REGISTRY_TOKEN" | docker login "${REGISTRY:-ghcr.io}" -u "${REGISTRY_USER:-github-actions}" --password-stdin
