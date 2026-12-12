@@ -1,0 +1,69 @@
+# The bot's own sentences, in English. A language file (locales/<code>.txt) may translate any of them with the
+# same key; {0}, {1}… are filled in by the bot. Keep Discord markdown (**bold**, <#channel>) as it is.
+
+bot.tafsir=Tafsir
+bot.listen=Listen
+bot.read_on=Read on
+bot.recite_surah=The whole surah, recited by {0}. Open the link to listen: {1}
+bot.recite_by=Recited by {0}. Press play on each file.
+bot.meaning=Meaning
+bot.ayahs=Ayahs
+bot.juz=Juz
+bot.juz_range=Juz {0} · {1} to {2}
+
+bot.search_title=“{0}”
+bot.search_none=No ayah in {0} has all of these words. Try fewer words, another spelling, or another translation with `translation:`.
+bot.search_more=-# {0} ayahs found; the first {1} are shown. Add a word to narrow it down.
+bot.search_open=Read one of these ayahs
+
+bot.verse_set=An ayah will be posted in {0} every day at **{1}** ({2}), in {3}.
+bot.verse_role=Each post mentions {0}. (The role must allow anyone to mention it: Server Settings › Roles.)
+bot.verse_kahf=On Fridays, a reminder to read Surah al-Kahf comes with it.
+bot.verse_tip=Check the bot may post there with `/settings test`. Change any option by running this again; stop with `/settings daily-verse-off`.
+bot.verse_off=The daily verse has stopped.
+bot.timezone_set=The server's time zone is **{0}**.
+bot.translation_set=The server's Quran translation is **{0}**.
+bot.reciter_set=`/recite` and the surah pages now use **{0}**.
+bot.lang_auto=The bot now answers each member in their own Discord language. Daily verses are posted in English.
+bot.lang_set=Language: **{0}**. Answers and daily verses use it; the Quran translation is {1} unless one is chosen.
+
+bot.settings_title=Settings for this server
+bot.not_set_tz=Not set: `/settings timezone`
+bot.lang_each=Each member's Discord language
+bot.by_language=by language
+bot.none_yet=None yet: `/settings daily-verse`
+bot.kahf_short=Kahf on Fridays
+bot.daily_verse=Daily verse
+bot.timezone=Time zone
+bot.language=Language
+bot.translation=Quran translation
+bot.reciter=Reciter
+bot.test_note=A test of how the daily verse will look here.
+bot.test_ok=Posted today's verse in {0}. The daily verse will look like that.
+
+bot.verse_of_day=Verse of the day
+bot.kahf_title=Friday: Surah al-Kahf
+bot.kahf_text=It is Friday. A reminder to read Surah al-Kahf (18) today: [read it on Global Quran]({0}).
+
+bot.my_on=Your daily verse is on.
+bot.my_off=Your daily verse has stopped.
+bot.my_none=You have no daily verse. Start it with `/dailyverse on timezone:` and your city.
+bot.my_cannot_dm=I can't send you direct messages, so the verse can't reach you. In Discord: User Settings › Privacy & Safety (or this server's Privacy Settings), allow direct messages, then try again. ({0})
+bot.my_test_ok=Sent you today's verse in your direct messages.
+bot.my_welcome_title=Your daily verse is on
+bot.my_welcome=I'll send you an ayah here every day at **{0}** ({1}), in Arabic with a translation. Stop any time with `/dailyverse off`.
+bot.my_summary=Every day at **{0}** ({1}), in {2}, by direct message.
+bot.my_tip=Change any option by running `/dailyverse on` again; `/dailyverse test` sends today's verse now; `/dailyverse off` stops it.
+
+bot.help_intro=The Quran in Discord: read any ayah in Arabic with 100+ translations, search it, listen to recitations, and get a verse every day.
+bot.help_read=Read
+bot.help_read_list=`/quran 2:255` with any translation, ◀ ▶ to read on · `/surah Al-Kahf` · `/juz 30` · `/random` · `/tafsir 2:255`\n`/search patience` finds ayahs by words, in any translation or in Arabic.
+bot.help_listen=Listen
+bot.help_listen_list=`/recite 2:255-257` sends the ayahs as audio files to play · `/recite 67` links the whole surah · pick a `reciter:`
+bot.help_daily=Verse of the day
+bot.help_daily_list=`/dailyverse on timezone:London` sends **you** an ayah by direct message every day, in any server or DM.
+bot.help_setup=Set up a server (Manage Server)
+bot.help_setup_list=1. `/settings daily-verse channel:#quran timezone:London`\n2. `/settings translation`, `reciter`, `language`\nThen `/settings test` and `/settings show`.
+bot.help_footer=Free, no votes, no paywall · globalquran.com
+bot.add_to_server=Add to a server
+bot.support=Support
