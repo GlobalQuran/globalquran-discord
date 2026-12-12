@@ -113,9 +113,14 @@ const (
 	lri = "\u2066"
 	rli = "\u2067"
 	pdi = "\u2069"
+	fsi = "\u2068"
 )
 
 func rtl(s string) string { return rli + s + pdi }
+
+// isolate keeps a name in its own direction inside a sentence, so an Arabic name does not pull the sentence's
+// punctuation to its side.
+func isolate(s string) string { return fsi + s + pdi }
 func ltr(s string) string { return lri + s + pdi }
 
 var easternDigits = []rune("٠١٢٣٤٥٦٧٨٩")
@@ -281,7 +286,7 @@ func (b *Bot) cmdRecite(ctx context.Context, r *req) (*Reply, error) {
 			return nil, uerr("%s", err.Error())
 		}
 		e := &discordgo.MessageEmbed{Title: fmt.Sprintf("🔊 %d. %s · %s", n, s.NameEnglish, s.NameArabic), URL: u, Color: Teal,
-			Description: r.lang.T("bot.recite_surah", rec.Name, u),
+			Description: r.lang.T("bot.recite_surah", isolate(rec.Name), u),
 			Footer:      &discordgo.MessageEmbedFooter{Text: rec.ID + " · " + SiteName, IconURL: IconURL}}
 		return &Reply{Embeds: []*discordgo.MessageEmbed{e}, Components: []discordgo.MessageComponent{discordgo.ActionsRow{Components: []discordgo.MessageComponent{
 			discordgo.Button{Label: r.lang.T("bot.listen"), Style: discordgo.LinkButton, URL: u},
@@ -320,7 +325,7 @@ func (b *Bot) cmdRecite(ctx context.Context, r *req) (*Reply, error) {
 	}
 	shown := quran.Ref{Surah: ref.Surah, From: ref.From, To: ref.From + len(files) - 1}
 	e := &discordgo.MessageEmbed{Title: fmt.Sprintf("🔊 %s %s · %s", s.NameEnglish, shown, s.NameArabic), URL: quran.ReaderURL(shown, ""),
-		Color: Teal, Description: r.lang.T("bot.recite_by", rec.Name),
+		Color: Teal, Description: r.lang.T("bot.recite_by", isolate(rec.Name)),
 		Footer: &discordgo.MessageEmbedFooter{Text: rec.ID + " · " + SiteName, IconURL: IconURL}}
 	return &Reply{Embeds: []*discordgo.MessageEmbed{e}, Files: files}, nil
 }

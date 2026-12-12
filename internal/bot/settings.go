@@ -96,7 +96,7 @@ func (b *Bot) cmdSettings(ctx context.Context, r *req) (*Reply, error) {
 		if err := b.Store.SaveGuild(g); err != nil {
 			return nil, err
 		}
-		return ok(lang.T("bot.reciter_set", rc.Name))
+		return ok(lang.T("bot.reciter_set", isolate(rc.Name)))
 	case "language":
 		code := r.str("language")
 		if code == "auto" {
